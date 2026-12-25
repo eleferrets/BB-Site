@@ -103,12 +103,14 @@
     .btns{gap:10px}.btn{padding:12px 20px}
     section{padding:48px 0}
     .sec-head{margin-bottom:24px}
-    /* projects: swipe row instead of six stacked cards */
-    .grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;margin-inline:-20px;padding-inline:20px;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-    .grid::-webkit-scrollbar{display:none}
-    .card{flex:0 0 78%;scroll-snap-align:start}
-    .meta{margin:14px 0 6px}
-    .card h3{font-size:21px}
+    /* projects: two compact columns */
+    .grid{gap:24px 12px}
+    .thumb{border-radius:5px}
+    .meta{margin:10px 0 4px;gap:6px}
+    .card h3{font-size:16px;line-height:1.2}
+    .arrow{font-size:15px}
+    .stack{font-size:11.5px;margin-bottom:6px}
+    .card p{font-size:13px;line-height:1.5}
     textarea{min-height:120px}
     form{gap:14px}
     footer{padding:24px 0}
