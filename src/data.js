@@ -70,11 +70,9 @@ export const skills = [
   "HTML",
   "CSS",
   "JavaScript",
-  "React.js",
-  "C",
-  "C++",
+  "React",
   "Java",
   "Express",
   "PostgreSQL",
-  "GIT",
+  "Git",
 ];
