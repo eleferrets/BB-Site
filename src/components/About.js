@@ -15,7 +15,7 @@ export default function About() {
           <div className="hero-body">
             <p>
               I am <strong>Brian Balthazar</strong> and I am a{" "}
-              <strong>Full-stack Web Developer</strong>. I have done{" "}
+              <strong>Software Engineer</strong>. I have done{" "}
               <strong>remote</strong> work for influential companies such as
               CodePath and iCIMS, and have collaborated with many amazing and
               talented people to create apps for consumers. I also make games

@@ -57,7 +57,7 @@ export const projects = [
 
 export const profile = {
   name: "Brian Balthazar",
-  role: "Full-stack Web Developer",
+  role: "Software Engineer",
   email: "info@bjbme.com",
   github: "https://github.com/eleferrets",
   photo: img("brian.jpg"),
