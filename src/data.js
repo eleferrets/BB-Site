@@ -23,7 +23,7 @@ export const projects = [
     title: "Mxer",
     stack: "Android Studio, Kotlin, Java",
     description:
-      "Mxer is an app that has users talk among different communities/interests!",
+      "Mxer is an app that lets users talk within communities based on shared interests!",
     image: img("mxer.jpg"),
     alt: "Mxer communities screen",
     link: "https://github.com/Corporate-Jargon/Mxer",

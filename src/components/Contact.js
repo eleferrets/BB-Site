@@ -49,8 +49,8 @@ export default function Contact() {
         <div>
           <h2>Contact Me</h2>
           <p>
-            If you want to ask me any questions about me or any of my projects,
-            then you are welcome to fill out this form! You can also email me at{" "}
+            If you have questions about me or my projects, feel free to fill
+            out this form! You can also email me at{" "}
             <a href={`mailto:${profile.email}`}>{profile.email}</a>!
           </p>
           <div className="links">
