@@ -29,7 +29,7 @@ export const projects = [
     link: "https://github.com/Corporate-Jargon/Mxer",
   },
   {
-    title: "My Redbubble Store",
+    title: "Redbubble Page",
     stack: "3-Peeps",
     description:
       "Features collections of my art that I have for sale on Redbubble!",
