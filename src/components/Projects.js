@@ -16,9 +16,9 @@ export default function Projects() {
               </div>
               <div className="meta">
                 <h3>{project.title}</h3>
-                <span className="arrow" aria-hidden="true">
-                  ↗
-                </span>
+                <svg className="arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
               </div>
               <div className="stack">{project.stack}</div>
               <p>{project.description}</p>

@@ -52,8 +52,8 @@
   .card:hover .thumb img{transform:scale(1.04)}
   .meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:20px 0 8px}
   .card h3{font:800 24px/1.15 var(--sans);letter-spacing:-.025em}
-  .arrow{color:var(--muted);transition:.2s;font-size:20px}
-  .card:hover .arrow{color:var(--accent);transform:translate(3px,-3px)}
+  .arrow{flex:none;align-self:center;width:18px;height:18px;fill:none;stroke:var(--muted);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;transition:.2s}
+  .card:hover .arrow{stroke:var(--accent);transform:translate(3px,-3px)}
   .stack{font-size:13px;font-weight:600;color:var(--accent);margin-bottom:10px}
   .card p{color:var(--muted);font-size:15.5px;line-height:1.65}
 
@@ -108,7 +108,7 @@
     .thumb{border-radius:5px}
     .meta{margin:10px 0 4px;gap:6px}
     .card h3{font-size:16px;line-height:1.2}
-    .arrow{font-size:15px}
+    .arrow{width:14px;height:14px}
     .stack{font-size:11.5px;margin-bottom:6px}
     .card p{font-size:13px;line-height:1.5}
     textarea{min-height:120px}
