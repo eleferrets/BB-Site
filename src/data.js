@@ -37,22 +37,6 @@ export const projects = [
     alt: "3-Peeps Redbubble store",
     link: "http://3-peeps.redbubble.com",
   },
-  {
-    title: "Newer Portfolio",
-    stack: "HTML, CSS, JS",
-    description: "This is the newer portfolio I made to showcase my skills!",
-    image: img("new-portfolio.jpg"),
-    alt: "Newer portfolio",
-    link: "https://my-bb-portfolio.netlify.app/index.html",
-  },
-  {
-    title: "Older Portfolio",
-    stack: "React",
-    description: "My older portfolio site, converted to a React app!",
-    image: img("old-portfolio.jpg"),
-    alt: "Older portfolio",
-    link: "https://eleferrets.github.io/IS117_Portfolio_React/",
-  },
 ];
 
 export const profile = {

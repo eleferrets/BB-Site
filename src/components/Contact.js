@@ -55,7 +55,6 @@ export default function Contact() {
           </p>
           <div className="links">
             <a href={profile.github}>GitHub</a>
-            <a href={profile.resume}>Resume</a>
           </div>
         </div>
 
