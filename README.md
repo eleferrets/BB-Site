@@ -4,6 +4,8 @@ One-page portfolio built with React and deployed on Netlify.
 
 ## Run it
 
+Needs Node 24. `.nvmrc` sets it for `nvm use` and for the Netlify build.
+
 ```
 npm install
 npm start        # dev server

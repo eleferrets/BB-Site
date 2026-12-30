@@ -53,9 +53,6 @@ export default function Contact() {
             out this form! You can also email me at{" "}
             <a href={`mailto:${profile.email}`}>{profile.email}</a>!
           </p>
-          <div className="links">
-            <a href={profile.github}>GitHub</a>
-          </div>
         </div>
 
         <form
