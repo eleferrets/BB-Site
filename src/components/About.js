@@ -28,6 +28,9 @@ export default function About() {
               <a className="btn ghost" href={profile.resume}>
                 My Resume
               </a>
+              <a className="btn ghost" href={profile.github}>
+                My GitHub
+              </a>
             </div>
           </div>
         </div>
